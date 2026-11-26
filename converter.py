@@ -44,7 +44,5 @@ try:
     else:
         print("Невірний вибір!")
         
-        # Temperature Converter v1.1
-        
 except ValueError:
     print("Помилка: введіть коректне число!")
